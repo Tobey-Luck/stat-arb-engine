@@ -1,5 +1,9 @@
 # Stat Arb Engine: Mean-Reversion and Pairs Trading Research
 
+[![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)]()
+[![Tests](https://img.shields.io/badge/tests-passing-brightgreen.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 This repository contains a small but complete research stack for statistical arbitrage:
 
 - Data ingestion and caching from Yahoo Finance.
@@ -9,6 +13,8 @@ This repository contains a small but complete research stack for statistical arb
 - Unit-tested, modular Python code.
 
 It is designed as a compact, self-contained “research sandbox” that mirrors how a junior quant or desk researcher would structure prototype trading ideas.
+
+![AAPL–MSFT spread, z-score, and equity curve](img/pairs_equity.png)
 
 ## Project structure
 
@@ -108,7 +114,7 @@ python -m pytest
 
 ## Notebooks
 
-- `pairs_trading_walkthrough.ipynb`  
+- `notebooks/pairs_trading_walkthrough.ipynb`  
 End-to-end walkthrough of an AAPL–MSFT pairs strategy data loading, hedge ratio estimation, spread construction, ADF test, OU fit, z-score signal generation, and portfolio backtest with plots and performance summary.
 
   ## Interpretation
