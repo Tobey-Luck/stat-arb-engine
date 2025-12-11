@@ -1,0 +1,40 @@
+# --- PYTHON BUILD ARTIFACTS ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# --- VIRTUAL ENVIRONMENTS ---
+.venv/
+venv/
+env/
+# If using conda:
+conda/
+*.conda
+
+# --- JUPYTER NOTEBOOK CHECKPOINTS ---
+.ipynb_checkpoints/
+
+# --- DATA DIRECTORIES ---
+data/
+*.parquet
+*.csv
+
+# --- PYTEST CACHE ---
+.pytest_cache/
+
+# --- VS CODE CONFIG ---
+.vscode/
+*.code-workspace
+
+# --- MISC SYSTEM FILES ---
+.DS_Store
+Thumbs.db
+
+# --- STRAY EXECUTION FILES (from Windows terminal use) ---
+.*history
+*.log
+
+# --- BUILD / DISTRIBUTION ---
+dist/
+build/
